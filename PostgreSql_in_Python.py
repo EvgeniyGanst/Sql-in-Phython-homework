@@ -68,7 +68,7 @@ def add_phone(conn, client_id, phone):
 
 
 def change_client(conn, client_id, first_name=None, second_name=None, email=None, phone=None):
-    """ Изменение данных клиента """
+    """ Изменение данных клиента  """
     updates = []
     values = []
 
